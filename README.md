@@ -1,3 +1,5 @@
+
+
 # spring-cloud-demo
 ## webUI
 ![](https://github.com/fengdong99/spring-cloud-demo/blob/master/img/eureka1.png)
@@ -16,7 +18,7 @@
 
     web访问eureka服务注册与服务发现集群
     http://eureka1:8098
-    http://eureka1:8099
+    http://eureka2:8099
     
     其他测试服务器都注册到eureka-server服务上
     eureka.client.serviceUrl.defaultZone=http://eureka1:8098/eureka/,http://eureka2:8099/eureka/
@@ -91,4 +93,3 @@
 ## admin demo服务
     spring.application.name=service-admin
     http://localhost:8200
-
